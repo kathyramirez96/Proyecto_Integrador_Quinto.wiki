@@ -6,7 +6,7 @@
 
 # NACIMIENTOS Y DEFUNCIONES
 
-![](RackMultipart20200804-4-87m5kp_html_e1e1a7a98599cd79.png)
+![](https://photos.google.com/photo/AF1QipO9i1anKEhK8pvTdiEGZmBj4t2czfSJoO4rHNzc)
 
 # INTEGRANTES:
 
