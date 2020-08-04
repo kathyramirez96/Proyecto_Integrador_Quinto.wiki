@@ -24,17 +24,12 @@
 
 Elaborar un sistema web que se conecte a una base de datos Postgres SQL y mediante el ingreso de los tipos de usuario gestionar o consultar la base de datos de nacimientos y defunciones, la obtención de datos para el sistema será desde la base de datos que enviara a reportes mediante un programa en eclipse y Servicios del año 2014 en el estado ecuatoriano.
 
-**OBJETIVO ESPECÍFICO**
 
-Se realizará el análisis de mujeres empleadas, hombres empleados, publicidad, alquiler de locales y edificios, remuneraciones y fondos de reserva a fin de establecer un marco de información necesaria que permita analizar la estructura del sector de hoteles, restaurantes y servicios facilitando su diagnóstico y planificación.
+**FASE DE ELABORACIÓN**
 
-El administrador podrá gestionar y consultar usuarios, podrá habilitar e inhabilitar su ingreso o eliminarlos, también podrá gestionar la base de datos de hoteles, restaurantes y servicios.
+DIAGRAMA DE CLASES
 
-**5. FASE DE ELABORACIÓN**
-
-5.1 DIAGRAMA DE CLASES
-
-5.2 DIAGRAMA DE CASOS DE USO
+DIAGRAMA DE CASOS DE USO
 
 CASOS DE USO GENERAL
 
@@ -51,7 +46,8 @@ DIAGRAMA DE DESPLIEGUE
 
 
 5.5 BASE DE DATOS
-![](https://lh3.googleusercontent.com/JbwDoykVdugCli4Dcj5AWwKeX7srgkaBFTPxV6zEkIu0pA12NCjkSwActx-FGSe9vxxhpt6HUwXPODPHB2SjxGithy2Adxs7-mDTkymFrDp_EHcBaC908z4dgKaw4v-H6HQZB4Z_cAUbjIQYDYevgeUJuI1T0yeLPT7073h2bb8h7tJx_wwijI9qbWk90v5XC-FdolObCrVEu_EQLa4SUaQofOrxFaDMdbFzNHSr3gSS8spo1hWxqrq7gOt7ltbgVuEXb-jWUuUygA0cIjsbgPQ0jy0jWfbaZ8UYBdlWlDifVIFt-S_Qk8rvQ8WzL9BYWwuPurGZkhyEw5vPPHg2eoa9uIbucwxUlZMKq5LeqWr1FvoStbT_XewMXYKS4d3GRYrH-NML7OKK4OtVtosHMRGljuBMjf-zoHZmVCmPlO7O3dQFutOY1vrvSaL1IveY7Y2n787i-Vo-kLi6nvWROBDJRcLAEru-_L8OXi6IYyQEKOsAYT1BJ87YLPliibcF1FCyjHLV25Ia3iCYQkZwHnMHJ98qxTbsBczCiQI8GNVV3zHL6YZUkJf59sr3MXYJgt7fee1XNMv3Gi7q_z8iDK6HSRG1SLWFY4LhLV8vwq5CYnacYBwGwqjV2xxa--lflbyVRpZEu5oH1FRaUHvB7jqSyHse7zIB0lCcDJxXaPHQzFwNjlKGviJZLKtwROM=w1061-h547-no?authuser=0)
+
+![](https://lh3.googleusercontent.com/aOl-Zh5ixC4wJ1PQrKUAfGKpt9TUFRn11jxrh9Pzvc7tZWnm-5KXXGzeYp3lF6bmmqStXeheOZzB7koDS6PtI5VkgXibzx_ozd_Hjm1kgXCkpPLhyIcIGr-pha1u4KAlvxq_Pzf9uGUEYvrYVcQItyMkU6jC4yiRDdJtneu0OITuC7ZvAgytGIhZMbvJ0nar6t-3lUE1SJqX-KLNP_Wh9_FVSve47maz3gB5en0wrizjbZY4DMwBmuTVyuVztPbp6DTGRQ9gdCKxDUadKsPI8Vl6reAFO-ALbB3linbmIxAYwIsG4EKJwNLBFriAbAZSfbEpXl8_uK6LRTqDrNlw9Q3UkUlU7DiS_o6d_Ic0fRJhN923FOmcrshFUDBQo8ExeCtP6rS-1O1YDWScSD-ZdeVfKgYE6wpF7g3XJ4YQUh09_uRMaISF6fIU1vTYaghg7yFMTrcW-BdCsGiUXIzJplm8_UZYhSlLKHzGjpzUv_ymBoJDzDAn23Y5GqiLLw-GZaOcJpqUeUFrQczQUaTldnoJWsGfCiSNRCNwdyzxG7cWpRQQ_HZ4qN7wF4zHGAoeYx60WzibI8SPIbEZ8KsRtecd6yaU04nybsM42s7Ug5IIZnP_sbO7FJle2Y0dBHdqTfrI5smKAIbqnBH45G-HYwFmXdk7hTL0vraEdGy_yLmLYZltTDtj3TVMUSqCT64=w798-h697-no?authuser=0)
 
 
 **6 FASE CONSTRUCCIÓN**
