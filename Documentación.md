@@ -19,33 +19,7 @@
 # AÑO:
 
 # 2020-2020
-
-ÍNDICE
-
-1. INTRODUCCIÓN……………………………………………………………………………………………………………3
-
-1. OBJETIVOS……………………………………………………………………………………………………………………3
-
-  1. GENERAL……………………………………………………………………………………………………………….3
-
-  1. ESPECÍFICOS ………………………………………………………………………………………………………….3
-
-5. FASE DE ELABORACIÓN ………………………………………………………………………………………………..6
-
-5.1 DIAGRAMA DE CLASES……………………………………………………………………………………………6
-
-5.2 DIAGRAMA DE CASOS DE USO……………………………………………………………………………….6
-
-5.3 DIAGRAMA COMPONENTES………………………………………………………………………………….7
-
-5.4 DIAGRAMA DESPLIEGUE………………………………………………………………………………….7
-
-5.5 BASE DE DATOS ………………………………………………………………………………….7
-
-REQUERIMIENTOS PENDENTES………………………………………………………………...8,9,10,11
-
-**1 OBJETIVOS**
-
+**OBJETIVO**
 **OBJETIVO GENERAL**
 
 Elaborar un sistema web que se conecte a una base de datos Postgres SQL y mediante el ingreso de los tipos de usuario gestionar o consultar la base de datos de nacimientos y defunciones, la obtención de datos para el sistema será desde la base de datos que enviara a reportes mediante un programa en eclipse y Servicios del año 2014 en el estado ecuatoriano.
