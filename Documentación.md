@@ -87,36 +87,3 @@ Durante esta fase de transición se busca garantizar que el producto este bien p
 ![](https://lh3.googleusercontent.com/mVyEtRyv7kshAaPyOVjnXyxoMrKJVbbqk8WofNo6rnhbVVLdpyuPtYYulY5rfHD_RW3A0LrZ-uwc4M9o47wpbRvUEUIGEXoveGhxAxLBf8DOh8_zN7YhMxhPe2gtYhsNZtgHg341PiP_DVgIjcy2OcBiTcKDZd7_2HCVgXpW9rN7P7oQwonjeFMSnEKcFBulRzDPIxyY9AGAF0SF-1Ebaqlds4nuF1w5RATf-0mu5OHOq7FdMJwL9xt220Oc8PusCU--nox8PP41KP6mCkqKRPJr3TJb3eJqdPQP7gTjHoDrRKuQQR0dcIGxI7968mIIesfodHv-HzB7nPPXzSCag4fPvvlnV-gWNhk_1kW7C1sSHSB7W6wnLiQsj2JtKnY8Qg4sdGb3hSwdXypv2J86DXwM5M66BT8CfmHCdT3b8vW-P-QZTJKsk8TUI_7k6-LegJJunxLHMaUpG6nYp83ellR1Y9qmQvYb6x8ZBIK5NN6H-JLUgiY5bIs8yEhoYMM7DqGsWAcUZL-MzqbqBW-j3m7KF-cUQn8XtagetSg93iiY_cv0GDdLTp_rYs6VyJZmOsCvkqc-83jB0DgBeR_UIPrEy6bYavlZ6lsHi_3PdmFa6899ZEQHKdlNh9nyzLRo0R2_cwBPwrnC9bDXwzJJVJ0jJ91Cgp8_ZLsWorTrg4Ih7XDaNFalGWexYiRLwMI=w617-h320-no?authuser=0)
 
 ![](https://lh3.googleusercontent.com/dwyT_Jn2olDQM6jGxKuwVA_SuZHLAPC3-NiQlQunkZCPVe3aNbFqd0M7z1KnjACtQP6MA7gEcrbZeabBtl6MiMPl3wIxIFqJ_lYlOZ94PH8yUshJnO2RR8Brv_sGjqdRuNOtnaIampWs9LMDG9vJMMggvsS8kva8WtkEExmxynr9zh_4_zOtSvID4waYflLdnkvO6AcQZwD4FWCAaQk1LgCf3L9UmnNKK43sZ99bNQ-vH5ojAQ4oEMfT69_1ELMe7UvSThHOzbxvZdkolkejvRGfedqyZO3ouf-22mTZu_nc_f6AY9A3F4qVu_DZQjr_o3k1K1pD4H4iwbv3_XSGINE91vOcKu3Nv3UenvHQg6aCbPkFfWKIqMv76nbO8rIPI5JG-GrPCiPrB2VZIRbgA1eQFnfW1-RnCsR1aKFTKTmIY-zV3osDdSwqBZG1HL3jNPuY1swu1ceUTkvRGf_hhLlobi84pr9mBQpV7-NmBlDQi1OKY4tndoT219F49Fl7kvS8Pstuuj8soWWgMWUHzi5xzgq_9dIuWE2GSO9Ro5PxWfmic31A7OMToDJY6Ktje_YVp7HmJZwNQoS-9XKGZT2pAwjrIdyVN6lgkhE3CwGrFVkineTVhQDl2l2mR9jXxaAcjA9sqmL97O_znv0LTwU3a-CG7ENCa2Mp9Pl2BlduDx9EKeDLKF_EHaahGFE=w616-h249-no?authuser=0)
-| **SegPrgm- 01** |
-# Regreso de pagina
- |
-| --- | --- |
-|
-# Descripción
- | Prueba de seguridad de finalización de sesiones. |
-| **Precondición** | El usuario debe haber iniciado sesión en el programa. |
-| **Secuencia**
-# Normal
- | **Paso** | **Acción** |
-| 1 | El usuario inicia sesión. |
-| 2 | El usuario finaliza la sesión actual. |
-| 4 | El usuario solicita al sistema regresar una página hacia atrás. |
-| 5 | El sistema regresa a la página anterior con los datos del usuario. |
-| **Postcondición** | El solicitante debe ser un usuario registrado. |
-| **solución** | Se implemento la librería httpsessions para controlar la finalización de la sesión de un usuario |
-
-| **SegPrgm- 02** |
-# Conexión a base de datos
- |
-| --- | --- |
-|
-# Descripción
- | Prueba de seguridad de conexión con BDD PostgreQSL |
-| **Precondición** | Deben estar activos los servicios de la base de datos en el servidor. |
-| **Secuencia**
-# Normal
- | **Paso** | **Acción** |
-| 1 | Se hace un ataque de diccionario para descifrar la clave de la base de datos. |
-| 2 | Se logra ingresar con la clave 1234 |
-| **Postcondición** | El solicitante debe ser un usuario registrado. |
-| **solución** | Se implementa una contraseña de tipo robusta (Caracteres y números) |
